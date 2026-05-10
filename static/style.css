@@ -1,0 +1,41 @@
+body {
+    background-color: #f4f6f9;
+    color: #222;
+}
+
+h1 {
+    font-weight: 700;
+}
+
+.card {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.card h6 {
+    color: #6c757d;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.card h3 {
+    font-weight: 700;
+    color: #0d6efd;
+}
+
+.table {
+    vertical-align: middle;
+}
+
+.btn {
+    border-radius: 8px;
+}
+
+#opis {
+    resize: none;
+}
+
+canvas {
+    max-height: 350px;
+}
