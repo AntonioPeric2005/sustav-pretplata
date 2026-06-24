@@ -46,9 +46,21 @@ Korisnik može:
 
 ---
 
-## Pokretanje projekta lokalno
-
-### Instalacija biblioteka
-
-```bash
+## Instalacija
+Skidanje koda s GitHub-a:
+git clone https://github.com/AntonioPeric2005/sustav-pretplata
+cd sustav-pretplata
+Instalacija potrebnih biblioteka:
 pip install -r requirements.txt
+Pokretanje aplikacije lokalno:
+python app.py
+Aplikacija će biti dostupna na:
+http://127.0.0.1:8080
+
+## Docker pokretanje
+Build Docker image-a:
+docker build -t sustav-pretplata .
+Pokretanje Docker containera:
+docker run -p 8080:8080 sustav-pretplata
+Nakon pokretanja aplikacija je dostupna na:
+http://127.0.0.1:8080
